@@ -1,0 +1,47 @@
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-06-01T09:13:55.885Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-06-01T09:13:55.890Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-06-01T09:13:55.890Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-06-01T09:13:55.891Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-06-01T09:13:55.891Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-06-01T09:13:55.892Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-06-01T09:13:55.892Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-06-01T09:13:55.892Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-06-01T09:13:55.893Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-06-01T09:13:55.906Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-06-01T09:13:55.907Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-06-01T09:13:55.907Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-06-01T09:13:56.552Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-06-01T09:13:56.572Z"}
+{"level":"error","message":"Error executing (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"dbname\",\"players\"]) with error message Access denied for user 'user'@'localhost' (using password: YES)","module":"DBInterface","timestamp":"2026-06-01T09:13:56.707Z"}
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-06-01T09:17:48.680Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-06-01T09:17:48.682Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-06-01T09:17:48.683Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-06-01T09:17:48.683Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-06-01T09:17:48.683Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-06-01T09:17:48.684Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-06-01T09:17:48.684Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-06-01T09:17:48.684Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-06-01T09:17:48.685Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-06-01T09:17:48.694Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-06-01T09:17:48.694Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-06-01T09:17:48.694Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-06-01T09:17:49.262Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-06-01T09:17:49.281Z"}
+{"level":"error","message":"Error executing (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"dbname\",\"players\"]) with error message Access denied for user 'user'@'localhost' (using password: YES)","module":"DBInterface","timestamp":"2026-06-01T09:17:49.405Z"}
+{"level":"debug","message":"Marketplace service started","module":"marketplace","timestamp":"2026-06-01T09:28:12.857Z"}
+{"level":"debug","message":"Call service started","module":"calls","timestamp":"2026-06-01T09:28:12.859Z"}
+{"level":"debug","message":"Player Service started","module":"player","timestamp":"2026-06-01T09:28:12.860Z"}
+{"level":"info","message":"Loading QBX bridge....","timestamp":"2026-06-01T09:28:12.860Z"}
+{"level":"info","message":"QBX bridge initialized","timestamp":"2026-06-01T09:28:12.860Z"}
+{"level":"debug","message":"Boot service started","module":"boot","timestamp":"2026-06-01T09:28:12.860Z"}
+{"level":"debug","message":"Messages service started","module":"messages","timestamp":"2026-06-01T09:28:12.861Z"}
+{"level":"debug","message":"Notes service started","module":"notes","timestamp":"2026-06-01T09:28:12.861Z"}
+{"level":"debug","message":"Contacts service started","module":"contact","timestamp":"2026-06-01T09:28:12.861Z"}
+{"level":"debug","message":"Photo service started","module":"photo","timestamp":"2026-06-01T09:28:12.870Z"}
+{"level":"debug","message":"Twitter service started","module":"twitter","timestamp":"2026-06-01T09:28:12.871Z"}
+{"level":"debug","message":"Match service started","module":"match","timestamp":"2026-06-01T09:28:12.871Z"}
+{"level":"debug","message":"Beginning database schema validation","module":"boot","timestamp":"2026-06-01T09:28:13.426Z"}
+{"level":"info","message":"Successfully started","timestamp":"2026-06-01T09:28:13.443Z"}
+{"level":"info","message":"Executed query (SELECT COUNT(*) as count\n                       FROM information_schema.tables\n                       WHERE table_schema = ?\n                         AND table_name = ? [\"qbox\",\"players\"]) in 111.3897ms'","module":"DBInterface","timestamp":"2026-06-01T09:28:13.538Z"}
+{"level":"info","message":"Executed query (SHOW COLUMNS IN players []) in 44.2742ms'","module":"DBInterface","timestamp":"2026-06-01T09:28:13.583Z"}
+{"level":"debug","message":"Database schema successfully validated","module":"boot","timestamp":"2026-06-01T09:28:13.583Z"}

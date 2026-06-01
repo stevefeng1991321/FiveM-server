@@ -1,0 +1,15 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 30439 Starting - 6/1/2026, 3:32:48 PM
+================================================================
+[15:33:40][feng_bai] created admins file
+[15:35:19][feng_bai] Config changes: general.serverName
+[15:35:19][feng_bai] Changing global settings via setup stepper and started Deployer.
+[15:35:31][feng_bai] Setting recipe.
+[15:35:53][feng_bai] Running recipe.
+[17:13:48][feng_bai] Config changes: server.dataPath
+[17:13:48][feng_bai] Changing global/fxserver settings via setup stepper.
+[17:17:38][feng_bai] [feng_bai] executed "RESTART SERVER"
+================================================================
+======== txAdmin v8.0.1 atop fxserver 30439 Starting - 6/1/2026, 5:28:01 PM
+================================================================
+[17:28:28][feng_bai] logged in from 127.0.0.1 via password
