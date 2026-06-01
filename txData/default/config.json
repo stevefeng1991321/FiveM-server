@@ -4,6 +4,6 @@
     "serverName": "obz-game"
   },
   "server": {
-    "dataPath": "D:/05_FiveM/txData/Qbox_1D3630.base/"
+    "dataPath": "D:/Github/FiveM-server/txData/Qbox_1D3630.base/"
   }
 }
